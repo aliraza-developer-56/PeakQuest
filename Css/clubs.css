@@ -1,0 +1,98 @@
+/*--------- CLUBS PAGE START ---------*/
+
+
+/* Clubs Hero */
+.clubs-hero {
+  background: url('/Images/Clubs/hero.jpg') center/cover no-repeat;
+  min-height: 70vh;
+  position: relative;
+}
+
+.clubs-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+}
+
+.clubs-hero .container {
+  position: relative;
+  z-index: 2;
+}
+
+
+/* Hero Underline */
+.underline {
+  width: 60px;
+  height: 4px;
+  background: #ffc107;
+  border-radius: 2px;
+}
+
+
+
+
+/* Club cards */
+.club-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-radius: 12px;
+  overflow: hidden;
+}
+.club-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+}
+
+/* Image zoom on hover */
+.card-img-wrapper {
+  overflow: hidden;
+}
+.card-img-wrapper img {
+  transition: transform 0.5s ease;
+}
+.club-card:hover .card-img-wrapper img {
+  transform: scale(1.08);
+}
+
+/* Card title style */
+.club-card .card-title {
+  font-weight: 600;
+  color: #032541;
+}
+
+
+
+
+/* Horizontal Divider */
+.simple-divider {
+    border: 0;
+    height: 2px;
+    background-color: #000000;
+    margin: 50px auto;
+    width: 80%;
+}
+
+
+
+
+
+/* Clubs Map Section */
+.clubs-map h2 {
+  font-family: 'Poppins', sans-serif;
+  color: #032541;
+}
+
+.map-container {
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.map-container iframe {
+  border: none;
+  width: 100%;
+  height: 450px;
+}
+
+
+
+/*--------- CLUBS PAGE END ---------*/

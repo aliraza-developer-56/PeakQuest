@@ -1,0 +1,200 @@
+/*--------- RECORDS PAGE START ---------*/
+
+/* ===== HERO SECTION ===== */
+.records-hero {
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+        url("/Images/Records/hero-img.jpg") center/cover no-repeat;
+    min-height: 70vh;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.records-hero h1 {
+    color: #fff;
+}
+
+.records-hero p {
+    font-size: 1.2rem;
+    color: #f0f0f0;
+}
+
+.records-hero .btn-warning {
+    font-weight: 500;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.records-hero .btn-warning:hover {
+    background-color: #ffb703;
+    transform: scale(1.05);
+}
+
+
+
+/* Hero Underline */
+.underline {
+    width: 60px;
+    height: 4px;
+    background: #ffc107;
+    border-radius: 2px;
+}
+
+
+
+
+
+/* ===== DETAILED RECORDS HIGHLIGHTS ===== */
+.records-highlights h2 {
+    color: #000005;
+}
+
+.records-highlights p {
+    font-size: 1rem;
+}
+
+/* Card hover effect */
+.hover-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-radius: 10px;
+}
+
+/* Lift + shadow on hover */
+.hover-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2);
+}
+
+/* Card title */
+.records-highlights .card-title {
+    color: #0b3d91;
+    margin-top: 0.9rem;
+    margin-bottom: 0.9rem;
+}
+
+/* Card text */
+.records-highlights .card-text {
+    font-size: 0.9rem;
+    line-height: 1.7;
+}
+
+/* Fixed image height + object-fit */
+.records-highlights .card-img-top {
+    height: 200px;
+    /* same height for all images */
+    object-fit: cover;
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+}
+
+
+
+
+
+
+/* Horizontal Divider */
+.simple-divider {
+    border: 0;
+    height: 2px;
+    background-color: #000000;
+    margin: 50px auto;
+    width: 80%;
+}
+
+
+
+
+
+/* ===== SUCCESS STORIES ===== */
+#success-stories h2 {
+     color: #000005;
+}
+
+#success-stories p {
+    font-size: 1rem;
+}
+
+#success-stories .card-img-top {
+    height: 250px;
+    /* uniform height */
+    object-fit: cover;
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+}
+
+#success-stories .card-title {
+    color: #0b3d91;
+    margin-bottom: 0.5rem;
+}
+
+#success-stories .card-text {
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+#success-stories .hover-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#success-stories .hover-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2);
+}
+
+#success-stories span {
+    display: block;
+    margin-top: 0.5rem;
+    font-size: 0.8rem;
+    color: #6c757d;
+}
+
+
+
+
+
+/* CTA Section with Background Image */
+#records-cta {
+  background: url('/Images/Records/hero-img.jpg') no-repeat center center;
+  background-size: cover;
+  position: relative;
+  padding: 80px 20px;
+}
+
+#records-cta::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(90, 56, 29, 0.6); 
+  z-index: 1;
+  border-radius: 12px;
+}
+
+#records-cta .cta-container {
+  position: relative;
+  z-index: 2;
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+#records-cta h2 {
+  font-size: 2rem;
+}
+
+#records-cta p {
+  font-size: 1rem;
+}
+
+#records-cta .btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+  transition: all 0.3s ease;
+}
+
+
+
+/*--------- RECORDS PAGE END ---------*/

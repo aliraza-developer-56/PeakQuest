@@ -1,0 +1,132 @@
+/*--------- HOME PAGE START ---------*/
+
+/*-- Hero --*/
+.hero {
+    background: url("/Images/Home/hero-img.webp") no-repeat center center/cover;
+    height: 100vh;
+    position: relative;
+    color: #fff;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.55);
+}
+
+.hero .container {
+    position: relative;
+    z-index: 1;
+}
+
+
+/* Hero Underline */
+.underline {
+  width: 60px;
+  height: 4px;
+  background: #ffc107; 
+  border-radius: 2px;
+}
+
+/* Section Headings */
+section h2 {
+    font-weight: 700;
+    margin-bottom: 1rem;
+    color: #08239e;
+}
+
+
+/* Explore Cards */
+.card i {
+    color: #ffd700;
+}
+
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Featured Cards */
+.mountain-card {
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.mountain-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* Image styling */
+.mountain-card img {
+    border-radius: 15px 15px 0 0;
+    transition: transform 0.5s ease, filter 0.5s ease;
+}
+
+.mountain-card:hover img {
+    transform: scale(1.1);
+    filter: brightness(80%);
+}
+
+/* Card body */
+.mountain-card .card-body {
+    padding: 1rem;
+}
+
+.mountain-card h5 {
+    font-weight: 600;
+    color: #1d3499;
+}
+
+.mountain-card p {
+    font-size: 0.9rem;
+    color: #555;
+}
+
+/* Quote Section */
+.quote {
+    background: url('/Images/Home/quote-img.jpg') no-repeat center top/cover;
+    position: relative;
+    min-height: 300px;
+    color: #fff;
+    padding: 60px 20px;
+}
+
+/* Dark overlay */
+.quote::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 1;
+}
+
+.quote-content {
+    position: relative;
+    z-index: 2;
+    max-width: 800px;
+}
+
+/* Text styling */
+.quote h3 {
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.4;
+    font-style: italic;
+    text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.6);
+}
+
+/*--------- HOME PAGE END ---------*/

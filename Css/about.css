@@ -1,0 +1,219 @@
+/*--------- ABOUT PAGE START ---------*/
+
+
+/* =====  HERO SECTION ===== */
+.about-hero {
+    background: url('/Images/About/hero.img.jpg') center/cover no-repeat;
+    min-height: 70vh;
+    position: relative;
+}
+
+.about-hero::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.55);
+}
+
+.about-hero .container {
+    position: relative;
+    z-index: 2;
+}
+
+
+/* Hero Underline */
+.underline {
+    width: 60px;
+    height: 4px;
+    background: #ffc107;
+    border-radius: 2px;
+}
+
+
+
+
+/* ===== OVERVIEW SECTION ===== */
+.about-overview h2 {
+    color: #08239e;
+    font-size: 2 rem;
+}
+
+.about-overview p {
+    line-height: 1.9;
+}
+
+.about-overview img {
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+
+
+
+
+/* Horizontal Divider */
+.simple-divider {
+    border: 0;
+    height: 2px;
+    background-color: #000000;
+    margin: 50px auto;
+    width: 80%;
+}
+
+
+
+
+
+/* ===== HISTORY SECTION ===== */
+.history h2 {
+    color: #000005;
+    text-transform: uppercase;
+}
+
+#history-intro {
+    font-size: 1.05rem;
+    color: #555;
+
+}
+
+.history h4 {
+    color: #08239e;
+    margin-bottom: 15px;
+}
+
+.history p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+}
+
+.history img {
+    border-radius: 12px;
+    transition: transform 0.3s ease;
+}
+
+.history img:hover {
+    transform: scale(1.03);
+}
+
+
+
+
+
+/* ===== CORE TECHNIQUES SECTION ===== */
+.about-techniques {
+    background: #f8f9fa;
+}
+
+.about-techniques {
+    color: #000005;
+}
+
+.about-techniques .card {
+    border-radius: 12px;
+    transition: all 0.3s ease;
+}
+
+.about-techniques .card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.about-techniques .icon i {
+    transition: 0.3s;
+}
+
+.about-techniques .card:hover .icon i {
+    transform: scale(1.2) rotate(5deg);
+}
+
+
+
+
+
+/* ===== SHELTERING & HAZARDS SECTINON ===== */
+.about-sheltering h2 {
+    color: #000005;
+}
+
+.shelter-box,
+.hazard-box {
+    background: #fff;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+}
+
+.shelter-box:hover,
+.hazard-box:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.about-sheltering ul li {
+    font-size: 0.95rem;
+    color: #444;
+    display: flex;
+    align-items: center;
+}
+
+
+
+
+
+/* ===== GALLERY SECTION ===== */
+.about-gallery h2 {
+    color: #000005;
+}
+
+.gallery-item {
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.gallery-item img {
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.gallery-item img:hover {
+    transform: scale(1.08);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+
+
+
+
+/* ===== CALL TO ACTION (CTA) SECTION ===== */
+.about-cta {
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+        url("/Images/About/CTA-img.jpg") center/cover no-repeat;
+    min-height: 400px;
+    margin: 50px auto 0 auto;
+    padding: 60px 20px;
+}
+
+.about-cta h2 {
+    font-size: 2rem;
+    color: #fff;
+}
+
+.about-cta p {
+    font-size: 1.1rem;
+    color: #ddd;
+}
+
+.about-cta .btn-warning {
+    border-radius: 7px;
+    transition: all 0.3s ease;
+}
+
+.about-cta .btn-warning:hover {
+    background-color: #ffb703;
+    transform: scale(1.05);
+}
+
+
+
+/*--------- ABOUT PAGE END ---------*/

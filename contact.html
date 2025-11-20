@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PeakQuest - Contact</title>
+
+  <!-- Google Fonts: Poppins -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5 CSS (CDN) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+  <!-- Global CSS -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/contact.css">
+</head>
+
+<body>
+
+  <!------ Navbar Start ------->
+
+  <nav class="navbar navbar-expand-lg navbar-dark shadow-sm custom-navbar fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold fs-4" href="index.html">🏔 PeakQuest</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="records.html">Records</a></li>
+          <li class="nav-item"><a class="nav-link" href="clubs.html">Clubs</a></li>
+          <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!------ Navbar End ------->
+
+
+
+  <!-- Main Section Start -->
+
+  <!-- ===== Contact Hero Section ===== -->
+  <section class="contact-hero text-white d-flex align-items-center">
+    <div class="container text-center">
+      <h1 class="display-4 fw-bold">Contact PeakQuest</h1>
+      <div class="underline mx-auto mb-3"></div>
+      <p class="lead">
+        We’d love to hear from you! Get in touch with us for queries, feedback, or collaboration.
+      </p>
+    </div>
+  </section>
+
+
+  <!-- ===== Feedback Form Section ===== -->
+  <section class="feedback-section py-5 bg-light">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <div class="card shadow-lg border-0 rounded-4">
+            <div class="card-body p-5">
+              <h2 class="fw-bold text-center mb-4">We Value Your Feedback</h2>
+              <p class="text-center text-muted mb-4">
+                Your thoughts help us improve and inspire future adventurers.
+              </p>
+
+              <form>
+                <!-- Name -->
+                <div class="mb-4">
+                  <label for="name" class="form-label fw-semibold">
+                    <i class="bi bi-person-fill me-2"></i> Full Name
+                  </label>
+                  <input type="text" class="form-control form-control-lg" id="name" placeholder="John Doe" required>
+                </div>
+
+                <!-- Email -->
+                <div class="mb-4">
+                  <label for="email" class="form-label fw-semibold">
+                    <i class="bi bi-envelope-fill me-2"></i> Email Address
+                  </label>
+                  <input type="email" class="form-control form-control-lg" id="email" placeholder="example@email.com"
+                    required>
+                </div>
+
+                <!-- Message -->
+                <div class="mb-4">
+                  <label for="message" class="form-label fw-semibold">
+                    <i class="bi bi-chat-dots-fill me-2 "></i> Your Message
+                  </label>
+                  <textarea class="form-control form-control-lg" id="message" rows="5"
+                    placeholder="Write your feedback..." required></textarea>
+                </div>
+
+                <!-- Submit Button -->
+                <div class="d-grid">
+                  <button type="submit" class="btn btn btn-lg rounded-pill shadow">
+                    <i class="bi bi-send-fill me-2"></i> Submit Feedback
+                  </button>
+                </div>
+              </form>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+
+
+  <!-- ===== Contact Info & Social Links ===== -->
+  <section class="contact-info-section py-5">
+    <div class="container">
+      <div class="row text-center text-md-start justify-content-center">
+
+        <!-- Address -->
+        <div class="col-md-4 mb-4">
+          <div class="info-card p-4 shadow-sm rounded-4 h-100">
+            <i class="bi bi-geo-alt-fill text-primary fs-2 mb-3"></i>
+            <h5 class="fw-bold mb-2">Our Address</h5>
+            <p class="text-muted mb-0">123 Mountain Road, Adventure City, Pakistan</p>
+          </div>
+        </div>
+
+        <!-- Email & Phone -->
+        <div class="col-md-4 mb-4">
+          <div class="info-card p-4 shadow-sm rounded-4 h-100">
+            <i class="bi bi-envelope-fill text-primary fs-2 mb-3"></i>
+            <h5 class="fw-bold mb-2">Email & Phone</h5>
+            <p class="text-muted mb-1">contact@mountainadventures.com</p>
+            <p class="text-muted mb-0">+92 300 1234567</p>
+          </div>
+        </div>
+
+        <!-- Social Links -->
+        <div class="col-md-4 mb-4">
+          <div class="info-card p-4 shadow-sm rounded-4 h-100">
+            <i class="bi bi-share-fill text-primary fs-2 mb-3"></i>
+            <h5 class="fw-bold mb-2">Follow Us</h5>
+            <div class="d-flex justify-content-center justify-content-md-start gap-3 mt-2">
+              <a href="#" class="text-primary fs-4"><i class="bi bi-facebook"></i></a>
+              <a href="#" class="text-info fs-4"><i class="bi bi-twitter"></i></a>
+              <a href="#" class="text-danger fs-4"><i class="bi bi-instagram"></i></a>
+              <a href="#" class="text-primary fs-4"><i class="bi bi-linkedin"></i></a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Main Section End -->
+
+
+
+
+
+
+  <!---------- Footer Start ---------->
+  <footer class="custom-footer text-white pt-5">
+    <div class="container">
+      <div class="row gy-4">
+        <!-- Website Info -->
+        <div class="col-md-3 text-center">
+          <h5 class="fw-bold">🏔 PeakQuest</h5>
+          <p class="small fs-6">
+            Explore the world of mountaineering – history, techniques, records, clubs,
+            and stories that inspire climbers worldwide.
+          </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="col-md-3 text-center">
+          <h5 class="fw-bold">Quick Links</h5>
+          <ul class="list-unstyled">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="records.html">Records</a></li>
+            <li><a href="clubs.html">Clubs</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="col-md-3 text-center">
+          <h5 class="fw-bold">Contact Info</h5>
+          <ul class="list-unstyled small fs-7">
+            <li><i class="bi bi-geo-alt-fill me-2"></i>123 Mountain Road, Adventure City</li>
+            <li><i class="bi bi-telephone-fill me-2"></i>+92 300 1234567</li>
+            <li><i class="bi bi-envelope-fill me-2"></i>info@peakquest.com</li>
+          </ul>
+        </div>
+
+        <!-- Social Links -->
+        <div class="col-md-3 text-center">
+          <h5 class="fw-bold">Follow Us</h5>
+          <p class="small fs-6">Stay connected on social media</p>
+          <div class="social-links">
+            <a href="#"><i class="bi bi-facebook"></i></a>
+            <a href="#"><i class="bi bi-twitter"></i></a>
+            <a href="#"><i class="bi bi-instagram"></i></a>
+            <a href="#"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+      </div>
+      <hr class="mt-4 mb-3 text-center">
+      <!-- Bottom Row -->
+      <div class="d-flex flex-column flex-md-row justify-content-between align-items-center small pb-3">
+        <div>© 2025 PeakQuest. All rights reserved.</div>
+        <div>
+          <a href="#" class="text-white me-3">Privacy Policy</a>
+          <a href="#" class="text-white me-3">Terms of Service</a>
+          <a href="#" class="text-white">Sitemap</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!---------- Footer End ---------->
+
+  <!-- Bootstrap JS (CDN) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

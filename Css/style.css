@@ -1,0 +1,86 @@
+/* Global Css */
+body {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+    padding-top: 60px;
+}
+
+/* -----Navbar Start ----- */
+.custom-navbar {
+    background: linear-gradient(180deg, #0c1d68, #114eb8);
+}
+
+.navbar-brand {
+    font-size: 1.5rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: #ffffff !important;
+}
+
+.navbar-brand:hover {
+    color: #ffd700 !important;
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+
+.nav-link {
+    font-weight: 500;
+    margin-left: 10px;
+    transition: all 0.3s ease;
+}
+
+.nav-link:hover {
+    color: #ffd700 !important;
+    transform: translateY(-2px);
+}
+
+.nav-link.active {
+    border-bottom: 2px solid #ffd700;
+}
+
+/* -----Navbar End ----- */
+
+
+
+/* --------Footer Start------- */
+.custom-footer {
+    background: linear-gradient(180deg, #0b3d91, #01336d);
+}
+
+.custom-footer h5 {
+    margin-bottom: 1rem;
+}
+
+.custom-footer ul {
+    padding: 0;
+}
+
+.custom-footer ul li {
+    margin-bottom: 0.5rem;
+}
+
+.custom-footer ul li a {
+    color: #fff;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.custom-footer ul li a:hover {
+    color: #ffd700;
+    padding-left: 5px;
+}
+
+.social-links a {
+    display: inline-block;
+    margin-right: 15px;
+    font-size: 1.3rem;
+    color: #fff;
+    transition: 0.3s;
+}
+
+.social-links a:hover {
+    color: #ffd700;
+    transform: scale(1.2);
+}
+
+/* --------Footer End------- */

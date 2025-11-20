@@ -1,0 +1,93 @@
+/*--------- CONTACT PAGE START ---------*/
+
+/* Contact Hero Section */
+.contact-hero {
+    background: url('https://wallpapercave.com/wp/wp5561870.jpg') center/cover no-repeat;
+    min-height: 70vh;
+    position: relative;
+}
+
+.contact-hero::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.55);
+    /* dark overlay */
+}
+
+.contact-hero .container {
+    position: relative;
+    z-index: 2;
+}
+
+
+/* Hero Underline */
+.underline {
+    width: 60px;
+    height: 4px;
+    background: #ffc107;
+    border-radius: 2px;
+}
+
+
+
+
+
+/* Feedback Section */
+.feedback-section .card {
+    border-radius: 16px;
+}
+
+.feedback-section h2 {
+    color: #000005;
+}
+
+.feedback-section .form-control,
+.feedback-section .form-select {
+    border-radius: 12px;
+    padding: 14px 18px;
+}
+
+.feedback-section .btn {
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease;
+}
+
+.feedback-section .btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+
+
+
+/* Feedback Section */
+.feedback-section .card {
+  border-radius: 16px;
+}
+
+.feedback-section .form-control,
+.feedback-section .form-select {
+  border-radius: 12px;
+  padding: 14px 18px;
+}
+
+.feedback-section .btn {
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+}
+
+.feedback-section .btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+
+
+
+/*--------- CONTACT PAGE END ---------*/
